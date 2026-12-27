@@ -1,8 +1,8 @@
 {
-    "version":  "1.3",
-    "changelog":  "Jawir\u0027s Optimizer v1.3 — Dukungan Token GitHub Admin standalone, Glecy Toast tanpa popup 127.0.0.1, judul \u0026 deskripsi UI rapi (by Raff x Axtoryn).",
-    "android_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.3/JawirsOptimizer-v1.3-Android.apk",
-    "windows_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.3/JawirsOptimizer-v1.3-PC.exe",
+    "version":  "1.4",
+    "changelog":  "Jawir\u0027s Optimizer v1.4 — Android Termux Auto-Run (RUN_COMMAND) + Deep Unlock FPS/Hz (MIUI/HyperOS/Samsung/AOSP/All Games), Laptop Extreme FPS Boost (GPU Priority 8, HAGS, Timer 0.5ms, Ultimate Perf, Power Throttling OFF, Shader Cache Cleaner) oleh Raff x Axtoryn.",
+    "android_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.4/JawirsOptimizer-v1.4-Android.apk",
+    "windows_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.4/JawirsOptimizer-v1.4-PC.exe",
     "redirect_url":  "",
     "revoked_keys":  [
 
