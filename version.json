@@ -1,8 +1,8 @@
 {
-    "version":  "1.2",
-    "changelog":  "Jawir\u0027s Optimizer v1.2 — Perbaikan Auto Build \u0026 Publish, perbaikan teks UTF-8, dan pembaruan UI Glecy lebih pas untuk layar Laptop (by Raff x Axtoryn).",
-    "android_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.2/JawirsOptimizer-v1.2-Android.apk",
-    "windows_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.2/JawirsOptimizer-v1.2-PC.exe",
+    "version":  "1.3",
+    "changelog":  "Jawir\u0027s Optimizer v1.3 — Dukungan Token GitHub Admin standalone, Glecy Toast tanpa popup 127.0.0.1, judul \u0026 deskripsi UI rapi (by Raff x Axtoryn).",
+    "android_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.3/JawirsOptimizer-v1.3-Android.apk",
+    "windows_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.3/JawirsOptimizer-v1.3-PC.exe",
     "redirect_url":  "",
     "revoked_keys":  [
 
