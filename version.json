@@ -1,8 +1,13 @@
-{
-  "version": "1.1",
-  "changelog": "Jawir's Optimizer v1.1 oleh Raff x Axtoryn — Glecy Liquid Glass UI, Unlock FPS 60 & Hz, Shizuku/Termux/Brevent/Root + OptiX Core, Auth & Lisensi AdminAps.",
-  "android_url": "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.1/JawirsOptimizer-v1.1-Android.apk",
-  "windows_url": "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.1/JawirsOptimizer-v1.1-PC.exe",
-  "revoked_keys": [],
-  "blocked_users": []
+﻿{
+    "version":  "1.2",
+    "changelog":  "Jawir\u0027s Optimizer v1.2 — Sinkronisasi URL Update Laptop \u0026 Android terhubung otomatis via Hub GitHub (by Raff x Axtoryn).",
+    "android_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.2/JawirsOptimizer-v1.2-Android.apk",
+    "windows_url":  "https://github.com/kunZzx/jawirs-optimizer/releases/download/v1.2/JawirsOptimizer-v1.2-PC.exe",
+    "redirect_url":  "",
+    "revoked_keys":  [
+
+                     ],
+    "blocked_users":  [
+
+                      ]
 }
